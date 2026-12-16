@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اكتب باحتراف | Typing Pro</title>
+<style>
+:root{--bg:#0b1020;--panel:#131b30;--panel2:#1a2540;--text:#edf3ff;--muted:#94a3bd;--accent:#6ee7b7;--blue:#7aa7ff;--bad:#ff7185;--line:#293653}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b2b4b 0,#0b1020 55%);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{max-width:1100px;margin:auto;padding:26px 20px 12px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--accent),var(--blue));display:grid;place-items:center;color:#071323;font-size:25px;font-weight:bold}
+h1{font-size:25px;margin:0}header p{color:var(--muted);margin:5px 0 0;font-size:13px}
+button,select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:var(--panel2);color:var(--text);cursor:pointer}
+button.primary{background:var(--accent);color:#071323;border:0;font-weight:bold}button:hover{filter:brightness(1.1)}
+main{max-width:1100px;margin:14px auto;padding:0 20px 40px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:15px}
+.stat,.work,.side{background:rgba(19,27,48,.94);border:1px solid var(--line);border-radius:18px;padding:17px}
+.stat span{display:block;color:var(--muted);font-size:13px}.stat strong{display:block;font-size:26px;margin-top:7px;color:var(--accent)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:15px}.work h2,.side h3{margin:0 0 14px;font-size:18px}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.toolbar select{min-width:135px}
+.progress{height:7px;background:#26334f;border-radius:9px;overflow:hidden;margin:12px 0 18px}.progress div{height:100%;width:0;background:var(--accent);transition:width .2s}
+.sample{background:#0d1528;border:1px solid var(--line);border-radius:14px;padding:20px;min-height:125px;font-size:21px;line-height:2.1;direction:auto;unicode-bidi:plaintext;letter-spacing:.2px}
+.sample .correct{color:var(--accent)}.sample .wrong{color:var(--bad);background:#4a2030;border-radius:3px}.sample .current{border-bottom:3px solid var(--blue);background:#263653}
+textarea{width:100%;margin-top:13px;min-height:125px;resize:vertical;background:#0d1528;border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--text);font:19px/1.9 Tahoma,Arial,sans-serif;outline:none}
+textarea:focus{border-color:var(--blue)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.hint{color:var(--muted);font-size:13px;line-height:1.8;margin-top:12px}
+.side{height:max-content}.side button{width:100%;text-align:right;margin:5px 0}.side button.active{border-color:var(--accent);color:var(--accent)}
+.lesson-desc{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 15px}
+.keyboard{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:16px;direction:ltr}.key{background:#202d49;border:1px solid #354563;border-radius:6px;text-align:center;padding:9px 0;font-size:12px;color:#cbd8f0}.key.hit{background:var(--accent);color:#071323;border-color:var(--accent)}
+.result{display:none;margin-top:15px;padding:16px;border-radius:14px;background:#102b2a;border:1px solid #27665c}.result.show{display:block}.result strong{color:var(--accent)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">⌨</div><div><h1>اكتب باحتراف</h1><p>اتعلم الطباعة السريعة خطوة بخطوة</p></div></div><button id="resetAll">إعادة ضبط التدريب</button></header>
+<main>
+<section class="stats">
+ <div class="stat"><span>السرعة (كلمة/دقيقة)</span><strong id="wpm">0</strong></div>
+ <div class="stat"><span>الدقة</span><strong id="accuracy">100%</strong></div>
+ <div class="stat"><span>الأخطاء</span><strong id="errors">0</strong></div>
+ <div class="stat"><span>الوقت</span><strong id="time">0:00</strong></div>
+</section>
+<div class="layout">
+<section class="work">
+ <h2>منطقة التدريب</h2>
+ <div class="toolbar">
+  <select id="language"><option value="en">English</option><option value="ar">العربية</option></select>
+  <select id="level"><option value="1">مبتدئ</option><option value="2">متوسط</option><option value="3">متقدم</option></select>
+  <select id="duration"><option value="60">دقيقة واحدة</option><option value="120">دقيقتان</option><option value="180">3 دقائق</option></select>
+  <button id="newText">نص جديد ↻</button>
+ </div>
+ <div class="progress"><div id="bar"></div></div>
+ <div class="sample" id="sample" aria-label="النص المطلوب كتابته"></div>
+ <textarea id="typing" placeholder="ابدأ الكتابة هنا... اضغط داخل المربع وابدأ التدريب" spellcheck="false"></textarea>
+ <div class="actions"><button class="primary" id="start">ابدأ / استمر</button><button id="restart">إعادة المحاولة</button><button id="showKeyboard">إظهار لوحة المفاتيح</button></div>
+ <div class="keyboard" id="keyboard" hidden></div>
+ <div class="result" id="result"></div>
+ <p class="hint">نصيحة: بص على الشاشة مش على الكيبورد، وخلي صوابعك مرتاحة. الدقة أهم من السرعة في البداية.</p>
+</section>
+<aside class="side">
+ <h3>مراحل التعلم</h3>
+ <p class="lesson-desc">اختار مرحلة وابدأ بالتدريج. كل ما تتقن مرحلة انتقل للي بعدها.</p>
+ <button class="active" data-lesson="1">١. الأساسيات — حروف سهلة</button>
+ <button data-lesson="2">٢. صف الارتكاز</button>
+ <button data-lesson="3">٣. كلمات وجمل</button>
+ <button data-lesson="4">٤. السرعة والدقة</button>
+ <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+ <h3>هدفك الأول</h3><p class="lesson-desc">حاول توصل إلى 25 كلمة في الدقيقة بدقة 95%، وبعدها ارفع الهدف تدريجيًا.</p>
+ <div style="background:#0d1528;padding:12px;border-radius:12px;color:var(--muted);font-size:13px;line-height:1.9">🏁 تذكّر: تدريب 10 دقائق يوميًا أفضل من التدريب مرة واحدة لمدة طويلة.</div>
+</aside>
+</div>
+</main>
+<footer>Typing Pro — تدريب مجاني على الكتابة باللمس</footer>
+<script>
+const texts={
+ en:{
+  1:["asdf jkl; asdf jkl; sad lad fall ask","aaa sss ddd fff jjj kkk lll ;;;","dad asks; a lad falls; a flask"],
+  2:["the quick brown fox jumps over the lazy dog","practice makes progress when you stay calm and focused","keep your fingers on the home row and type with care"],
+  3:["I am learning to type faster without looking at the keyboard.","Small steps every day can make a big difference.","Accuracy comes first. Speed will improve with practice."],
+  4:["A professional typist combines rhythm, accuracy, and steady focus.","The best way to improve is to practice consistently and review your results.","Technology helps us learn, create, communicate, and solve problems."]
+ },
+ ar:{
+  1:["سسس ااا للل ييي سسس ااا للل ييي","ب ب ب ت ت ت ن ن ن م م م","باب ماما بابا نام"],
+  2:["تدرب بهدوء وضع أصابعك على صف الارتكاز","حافظ على وضع مريح لليدين ولا تضغط بقوة على الأزرار","السرعة تأتي مع التدريب المنتظم والدقة"],
+  3:["أنا أتعلم الكتابة بسرعة دون النظر إلى لوحة المفاتيح.","التدريب كل يوم يساعدني على تحقيق تقدم ملحوظ.","ابدأ ببطء ثم زد سرعتك عندما تتحسن دقتك."],
+  4:["الكتابة الاحترافية تحتاج إلى الدقة والتركيز والإيقاع المنتظم.","خصص وقتا قصيرا كل يوم للتدريب وراقب تطور مستواك.","استخدم جميع أصابعك وحاول ألا تنظر إلى لوحة المفاتيح أثناء الكتابة."]
+ }};
+const $=id=>document.getElementById(id);
+let lesson=1,target="",started=false,startAt=0,timer=null,elapsed=0,limit=60,finished=false;
+function pickText(){let lang=$("language").value,lev=+$("level").value;let pool=texts[lang][lesson]||texts[lang][lev];return pool[Math.floor(Math.random()*pool.length)]}
+function render(){let typed=$("typing").value,html="";for(let i=0;i<target.length;i++){let cls=i<typed.length?(typed[i]===target[i]?"correct":"wrong"):(i===typed.length?"current":"");html+=`<span class="${cls}">${escapeHtml(target[i])}</span>`}$("sample").innerHTML=html;$("bar").style.width=Math.min(100,typed.length/target.length*100)+"%"}
+function escapeHtml(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;")}
+function metrics(){let typed=$("typing").value,correct=0;for(let i=0;i<typed.length;i++)if(typed[i]===target[i])correct++;let errors=typed.length-correct,mins=Math.max(elapsed,1)/60,wpm=Math.round((correct/5)/mins);$("wpm").textContent=elapsed? wpm:0;$("accuracy").textContent=(typed.length?Math.round(correct/typed.length*100):100)+"%";$("errors").textContent=errors;$("time").textContent=Math.floor(elapsed/60)+":"+String(elapsed%60).padStart(2,"0")}
+function stop(){clearInterval(timer);timer=null;finished=true;let typed=$("typing").value,correct=0;for(let i=0;i<typed.length;i++)if(typed[i]===target[i])correct++;let acc=typed.length?Math.round(correct/typed.length*100):0;let wpm=Math.round((correct/5)/(Math.max(elapsed,1)/60));$("result").classList.add("show");$("result").innerHTML=`<strong>أحسنت! خلص التدريب.</strong><br>سرعتك: ${wpm} كلمة/دقيقة — الدقة: ${acc}% — الأخطاء: ${typed.length-correct}`;$("typing").disabled=true}
+function tick(){elapsed=Math.floor((Date.now()-startAt)/1000);if(elapsed>=limit){elapsed=limit;metrics();stop();return}metrics()}
+function begin(){if(finished)return;if(!started){started=true;startAt=Date.now()-elapsed*1000;timer=setInterval(tick,250)}$("typing").focus()}
+function reset(){clearInterval(timer);timer=null;started=false;finished=false;elapsed=0;target=pickText();$("typing").value="";$("typing").disabled=false;$("result").classList.remove("show");$("result").innerHTML="";metrics();render()}
+$("typing").addEventListener("input",()=>{if(!started)begin();render();metrics();if($("typing").value.length>=target.length)stop()});
+$("start").onclick=begin;$("restart").onclick=reset;$("newText").onclick=reset;$("resetAll").onclick=()=>{lesson=1;document.querySelectorAll("[data-lesson]").forEach(b=>b.classList.toggle("active",b.dataset.lesson==="1"));reset()};
+$("language").onchange=reset;$("level").onchange=reset;$("duration").onchange=()=>{limit=+$("duration").value;reset()};
+document.querySelectorAll("[data-lesson]").forEach(b=>b.onclick=()=>{lesson=+b.dataset.lesson;document.querySelectorAll("[data-lesson]").forEach(x=>x.classList.toggle("active",x===b));$("level").value=String(Math.min(3,lesson));reset()});
+const keys="qwertyuiopasdfghjkl;zxcvbnm,.".split("");$("keyboard").innerHTML=keys.map(k=>`<div class="key" data-key="${k}">${k}</div>`).join("");
+$("showKeyboard").onclick=()=>{$("keyboard").hidden=!$("keyboard").hidden;$("showKeyboard").textContent=$("keyboard").hidden?"إظهار لوحة المفاتيح":"إخفاء لوحة المفاتيح"};
+document.addEventListener("keydown",e=>{let k=e.key.toLowerCase();document.querySelectorAll(".key").forEach(el=>el.classList.toggle("hit",el.dataset.key===k));setTimeout(()=>document.querySelectorAll(".key").forEach(el=>el.classList.remove("hit")),180)});
+limit=+$("duration").value;reset();
+</script>
+</body></html>
