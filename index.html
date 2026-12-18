@@ -116,4 +116,27 @@ $("showKeyboard").onclick=()=>{$("keyboard").hidden=!$("keyboard").hidden;$("sho
 document.addEventListener("keydown",e=>{let k=e.key.toLowerCase();document.querySelectorAll(".key").forEach(el=>el.classList.toggle("hit",el.dataset.key===k));setTimeout(()=>document.querySelectorAll(".key").forEach(el=>el.classList.remove("hit")),180)});
 limit=+$("duration").value;reset();
 </script>
+  
+<button id="installApp" style="display:none; padding:12px 20px; border:0; border-radius:10px; background:#6e7bff; color:white; cursor:pointer; font-size:16px;">
+  📥 تثبيت تطبيق Typing Pro
+</button>
+
+<script>
+let installPrompt;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  installPrompt = e;
+  document.getElementById('installApp').style.display = 'block';
+});
+
+document.getElementById('installApp').addEventListener('click', async () => {
+  if (!installPrompt) return;
+  installPrompt.prompt();
+  await installPrompt.userChoice;
+  installPrompt = null;
+});
+</script>
+
 </body></html>
+
