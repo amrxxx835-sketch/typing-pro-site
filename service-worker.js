@@ -1,10 +1,11 @@
 
-const CACHE_NAME = "typing-pro-v1";
+const CACHE_NAME = "typing-pro-v2";
 
 const FILES_TO_CACHE = [
   "/typing-pro-site/",
   "/typing-pro-site/index.html",
-  "/typing-pro-site/manifest.json"
+  "/typing-pro-site/manifest.json",
+  "/typing-pro-site/icon.png"
 ];
 
 self.addEventListener("install", (event) => {
