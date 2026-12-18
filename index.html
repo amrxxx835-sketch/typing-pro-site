@@ -46,7 +46,11 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 </style>
 </head>
 <body>
-<header><div class="brand"><div class="logo">⌨</div><div><h1>اكتب باحتراف</h1><p>اتعلم الطباعة السريعة خطوة بخطوة</p></div></div><button id="resetAll">إعادة ضبط التدريب</button></header>
+<header><div class="brand"><div class="logo">⌨</div><div><h1>اكتب باحتراف</h1><p>اتعلم الطباعة السريعة خطوة بخطوة</p></div></div><button id="resetAll">إعادة ضبط التدريب</button>
+<button id="installApp" style="display:none; padding:12px 20px; border:0; border-radius:10px; background:#6e7bff; color:white; cursor:pointer; font-size:16px;">
+📲 تثبيت التطبيق
+</button>
+</header>
 <main>
 <section class="stats">
  <div class="stat"><span>السرعة (كلمة/دقيقة)</span><strong id="wpm">0</strong></div>
@@ -119,9 +123,7 @@ document.addEventListener("keydown",e=>{let k=e.key.toLowerCase();document.query
 limit=+$("duration").value;reset();
 </script>
   
-<button id="installApp" style="display:none; padding:12px 20px; border:0; border-radius:10px; background:#6e7bff; color:white; cursor:pointer; font-size:16px;">
-  📥 تثبيت تطبيق Typing Pro
-</button>
+
 
 <script>
 let installPrompt;
