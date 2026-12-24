@@ -291,7 +291,7 @@ $("themeBtn").onclick=()=>{data.theme=data.theme==="dark"?"light":"dark";documen
 document.documentElement.dataset.theme=data.theme;$("themeBtn").textContent=data.theme==="dark"?"☀️ المظهر":"🌙 المظهر";
 limit=+$("duration").value;lesson=+$("level").value;reset();renderAll();
 let installPrompt;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;$("installApp").style.display="inline-block";});$("installApp").onclick=async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installApp").style.display="none";};
-if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(err=>console.warn("Service Worker:",err)));}
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").then(reg=>reg.update()).catch(err=>console.warn("Service Worker:",err)));}
 </script>
 </body>
 </html>
