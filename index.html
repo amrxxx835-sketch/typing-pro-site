@@ -1,153 +1,297 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#0b1020">
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2L4HB5K1HM"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-2L4HB5K1HM');
-</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>اكتب باحتراف | Typing Pro</title>
- <meta property="og:title" content="Typing Pro - اكتب باحتراف">
-<meta property="og:description" content="تعلم الكتابة بسرعة واحترافية">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="./manifest.json">
+<meta name="description" content="منصة Typing Pro لتعلم الكتابة السريعة بالعربية والإنجليزية مع تحديات وإحصائيات وإنجازات.">
+<meta property="og:title" content="Typing Pro - اكتب باحتراف">
+<meta property="og:description" content="تدرّب، قِس سرعتك، وطوّر مهارتك في الكتابة بالعربية والإنجليزية.">
 <meta property="og:image" content="https://amrxxx835-sketch.github.io/typing-pro-site/preview.png">
 <meta property="og:url" content="https://amrxxx835-sketch.github.io/typing-pro-site/">
 <meta property="og:type" content="website">
+<title>اكتب باحتراف | Typing Pro</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2L4HB5K1HM"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-2L4HB5K1HM');
+</script>
 <style>
-:root{--bg:#0b1020;--panel:#131b30;--panel2:#1a2540;--text:#edf3ff;--muted:#94a3bd;--accent:#6ee7b7;--blue:#7aa7ff;--bad:#ff7185;--line:#293653}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b2b4b 0,#0b1020 55%);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
-header{max-width:1100px;margin:auto;padding:26px 20px 12px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,var(--accent),var(--blue));display:grid;place-items:center;color:#071323;font-size:25px;font-weight:bold}
-h1{font-size:25px;margin:0}header p{color:var(--muted);margin:5px 0 0;font-size:13px}
-button,select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:11px 14px;background:var(--panel2);color:var(--text);cursor:pointer}
-button.primary{background:var(--accent);color:#071323;border:0;font-weight:bold}button:hover{filter:brightness(1.1)}
-main{max-width:1100px;margin:14px auto;padding:0 20px 40px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:15px}
-.stat,.work,.side{background:rgba(19,27,48,.94);border:1px solid var(--line);border-radius:18px;padding:17px}
-.stat span{display:block;color:var(--muted);font-size:13px}.stat strong{display:block;font-size:26px;margin-top:7px;color:var(--accent)}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:15px}.work h2,.side h3{margin:0 0 14px;font-size:18px}
-.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.toolbar select{min-width:135px}
-.progress{height:7px;background:#26334f;border-radius:9px;overflow:hidden;margin:12px 0 18px}.progress div{height:100%;width:0;background:var(--accent);transition:width .2s}
-.sample{background:#0d1528;border:1px solid var(--line);border-radius:14px;padding:20px;min-height:125px;font-size:21px;line-height:2.1;direction:auto;unicode-bidi:plaintext;letter-spacing:.2px}
-.sample .correct{color:var(--accent)}.sample .wrong{color:var(--bad);background:#4a2030;border-radius:3px}.sample .current{border-bottom:3px solid var(--blue);background:#263653}
-textarea{width:100%;margin-top:13px;min-height:125px;resize:vertical;background:#0d1528;border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--text);font:19px/1.9 Tahoma,Arial,sans-serif;outline:none}
-textarea:focus{border-color:var(--blue)}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.hint{color:var(--muted);font-size:13px;line-height:1.8;margin-top:12px}
-.side{height:max-content}.side button{width:100%;text-align:right;margin:5px 0}.side button.active{border-color:var(--accent);color:var(--accent)}
-.lesson-desc{font-size:13px;color:var(--muted);line-height:1.8;margin:10px 0 15px}
-.keyboard{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:16px;direction:ltr}.key{background:#202d49;border:1px solid #354563;border-radius:6px;text-align:center;padding:9px 0;font-size:12px;color:#cbd8f0}.key.hit{background:var(--accent);color:#071323;border-color:var(--accent)}
-.result{display:none;margin-top:15px;padding:16px;border-radius:14px;background:#102b2a;border:1px solid #27665c}.result.show{display:block}.result strong{color:var(--accent)}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
-@media(max-width:800px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+:root{color-scheme:dark;--bg:#090e1b;--bg2:#101a2c;--panel:#121d31;--panel2:#192841;--panel3:#0d1729;--text:#edf4ff;--muted:#9aabc4;--line:#293c59;--accent:#65e6b8;--blue:#81a9ff;--gold:#ffd37a;--bad:#ff788d;--shadow:0 18px 50px #0005}
+:root[data-theme="light"]{color-scheme:light;--bg:#edf2fa;--bg2:#e4ecf8;--panel:#fff;--panel2:#eff4fb;--panel3:#f7f9fd;--text:#14233c;--muted:#63748f;--line:#d7e0ee;--accent:#087d60;--blue:#386fd2;--gold:#a56c00;--bad:#d33b58;--shadow:0 14px 38px #16345a14}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% -10%,#24416a70,transparent 38%),linear-gradient(160deg,var(--bg2),var(--bg) 52%);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+button,input,select,textarea{font:inherit}
+button,select{border:1px solid var(--line);border-radius:12px;padding:10px 13px;background:var(--panel2);color:var(--text);cursor:pointer}
+button{transition:transform .15s,border-color .15s,filter .15s}
+button:hover{filter:brightness(1.08);border-color:var(--blue)}
+button:active{transform:scale(.985)}
+button:disabled{opacity:.5;cursor:not-allowed}
+button.primary{background:linear-gradient(135deg,var(--accent),#8deccf);border:0;color:#08251e;font-weight:800}
+button.ghost{background:transparent}
+button.active{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--panel2))}
+input{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--panel3);color:var(--text);min-width:0}
+header{max-width:1200px;margin:auto;padding:23px 20px 12px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,var(--accent),var(--blue));display:grid;place-items:center;color:#06231b;font-size:26px;font-weight:bold;box-shadow:0 9px 28px #65e6b833}
+h1{font-size:24px;margin:0}.brand p{font-size:12px;color:var(--muted);margin:5px 0 0}
+.header-actions{display:flex;gap:8px;flex-wrap:wrap}
+main{max-width:1200px;margin:0 auto;padding:12px 20px 46px}
+.nav{display:flex;gap:8px;overflow:auto;padding:5px 0 16px}
+.nav button{white-space:nowrap;min-width:max-content}
+.page{display:none}.page.active{display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:15px}
+.stat,.panel,.mini-card{background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.stat{padding:15px 17px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:26px;margin-top:7px;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:11px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:15px;align-items:start}
+.panel{padding:18px}.panel h2,.panel h3{margin:0 0 13px}.panel h2{font-size:19px}.panel h3{font-size:16px}
+.side{position:sticky;top:12px}.side .side-note{color:var(--muted);font-size:12px;line-height:1.9}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:13px}.toolbar select{min-width:125px}
+.progress{height:8px;background:var(--panel3);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:12px 0 16px}.progress div{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--blue));transition:width .18s}
+.sample{background:var(--panel3);border:1px solid var(--line);border-radius:15px;padding:18px;min-height:126px;font-size:21px;line-height:2.05;direction:auto;unicode-bidi:plaintext;letter-spacing:.1px;overflow-wrap:anywhere}
+.sample .correct{color:var(--accent)}.sample .wrong{color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,transparent);border-radius:3px}.sample .current{border-bottom:3px solid var(--blue);background:color-mix(in srgb,var(--blue) 18%,transparent)}
+textarea{width:100%;margin-top:12px;min-height:122px;resize:vertical;background:var(--panel3);border:1px solid var(--line);border-radius:14px;padding:15px;color:var(--text);font:19px/1.9 Tahoma,Arial,sans-serif;outline:none}
+textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 15%,transparent)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+.hint{color:var(--muted);font-size:12px;line-height:1.8;margin-top:12px}
+.keyboard{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:14px;direction:ltr}
+.key{background:var(--panel2);border:1px solid var(--line);border-radius:7px;text-align:center;padding:9px 0;font-size:12px;color:var(--muted);min-width:0}
+.key.hit{background:var(--accent);color:#06251c;border-color:var(--accent)}
+.result{display:none;margin-top:14px;padding:16px;border-radius:14px;background:color-mix(in srgb,var(--accent) 10%,var(--panel));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));line-height:2}
+.result.show{display:block}.result strong{color:var(--accent)}
+.daily-box{padding:14px;border:1px solid color-mix(in srgb,var(--gold) 38%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--panel));border-radius:15px;margin-bottom:14px}
+.daily-box strong{color:var(--gold)}.daily-box p{margin:6px 0;color:var(--muted);font-size:12px;line-height:1.8}
+.side button.lesson{width:100%;text-align:right;margin:4px 0}.side button.lesson.active{border-color:var(--accent);color:var(--accent)}
+.side-sep{border:0;border-top:1px solid var(--line);margin:15px 0}
+.grid-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.section-head p{color:var(--muted);margin:4px 0 0;font-size:12px}
+.big-number{font-size:30px;color:var(--accent);font-weight:800}
+.mini-card{padding:16px;box-shadow:none}.mini-card span{display:block;color:var(--muted);font-size:12px}.mini-card strong{display:block;font-size:24px;margin-top:8px}
+.chart{height:205px;display:flex;align-items:end;gap:10px;padding:18px 8px 4px;border-bottom:1px solid var(--line);direction:ltr}
+.bar-col{height:100%;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:7px;min-width:0}
+.bar{width:min(100%,42px);min-height:3px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--blue),var(--accent));position:relative}
+.bar-col small{color:var(--muted);font-size:10px;white-space:nowrap}
+.empty{padding:25px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:13px}
+.coach-list{display:grid;gap:9px}.coach-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--panel3)}
+.coach-char{font-size:23px;font-weight:800;color:var(--bad);min-width:38px;text-align:center}
+.badge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.achievement{padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--panel3);opacity:.55}
+.achievement.unlocked{opacity:1;border-color:color-mix(in srgb,var(--gold) 50%,var(--line));background:color-mix(in srgb,var(--gold) 7%,var(--panel))}
+.achievement .medal{font-size:27px}.achievement strong{display:block;margin:8px 0 4px}.achievement small{color:var(--muted);font-size:11px;line-height:1.7}
+.form-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.form-row input{flex:1;min-width:180px}
+.certificate-box{padding:17px;border:1px dashed var(--gold);border-radius:15px;background:color-mix(in srgb,var(--gold) 6%,var(--panel));line-height:1.9}
+.muted{color:var(--muted)}.tag{display:inline-flex;padding:4px 9px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);font-size:11px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:22px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static}.grid-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){header{padding:17px 14px}main{padding:8px 13px 35px}.stats{grid-template-columns:repeat(2,1fr)}.stat strong{font-size:23px}.grid-two,.grid-three{grid-template-columns:1fr}.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:14px}.sample{font-size:18px;min-height:115px}.toolbar select{flex:1;min-width:110px}.header-actions button{padding:9px 10px;font-size:12px}}
 </style>
 </head>
 <body>
-<header><div class="brand"><div class="logo">⌨</div><div><h1>اكتب باحتراف</h1><p>اتعلم الطباعة السريعة خطوة بخطوة</p></div></div><button id="resetAll">إعادة ضبط التدريب</button>
-<button id="installApp" style="display:none; padding:12px 20px; border:0; border-radius:10px; background:#6e7bff; color:white; cursor:pointer; font-size:16px;">
-📲 تثبيت التطبيق
-</button>
+<header>
+ <div class="brand"><div class="logo">⌨</div><div><h1>اكتب باحتراف</h1><p>Typing Pro — درّب مهارتك، تابع تقدمك، واكسب إنجازاتك</p></div></div>
+ <div class="header-actions">
+  <button id="themeBtn" class="ghost" title="تبديل المظهر">☀️ المظهر</button>
+  <button id="installApp" style="display:none">📲 تثبيت التطبيق</button>
+  <button id="resetAll" class="ghost">إعادة ضبط البيانات</button>
+ </div>
 </header>
 <main>
-<section class="stats">
- <div class="stat"><span>السرعة (كلمة/دقيقة)</span><strong id="wpm">0</strong></div>
- <div class="stat"><span>الدقة</span><strong id="accuracy">100%</strong></div>
- <div class="stat"><span>الأخطاء</span><strong id="errors">0</strong></div>
- <div class="stat"><span>الوقت</span><strong id="time">0:00</strong></div>
-</section>
-<div class="layout">
-<section class="work">
- <h2>منطقة التدريب</h2>
- <div class="toolbar">
-  <select id="language"><option value="en">English</option><option value="ar">العربية</option></select>
-  <select id="level"><option value="1">مبتدئ</option><option value="2">متوسط</option><option value="3">متقدم</option></select>
-  <select id="duration"><option value="60">دقيقة واحدة</option><option value="120">دقيقتان</option><option value="180">3 دقائق</option></select>
-  <button id="newText">نص جديد ↻</button>
- </div>
- <div class="progress"><div id="bar"></div></div>
- <div class="sample" id="sample" aria-label="النص المطلوب كتابته"></div>
- <textarea id="typing" placeholder="ابدأ الكتابة هنا... اضغط داخل المربع وابدأ التدريب" spellcheck="false"></textarea>
- <div class="actions"><button class="primary" id="start">ابدأ / استمر</button><button id="restart">إعادة المحاولة</button><button id="showKeyboard">إظهار لوحة المفاتيح</button></div>
- <div class="keyboard" id="keyboard" hidden></div>
- <div class="result" id="result"></div>
- <p class="hint">نصيحة: بص على الشاشة مش على الكيبورد، وخلي صوابعك مرتاحة. الدقة أهم من السرعة في البداية.</p>
-</section>
-<aside class="side">
- <h3>مراحل التعلم</h3>
- <p class="lesson-desc">اختار مرحلة وابدأ بالتدريج. كل ما تتقن مرحلة انتقل للي بعدها.</p>
- <button class="active" data-lesson="1">١. الأساسيات — حروف سهلة</button>
- <button data-lesson="2">٢. صف الارتكاز</button>
- <button data-lesson="3">٣. كلمات وجمل</button>
- <button data-lesson="4">٤. السرعة والدقة</button>
- <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
- <h3>هدفك الأول</h3><p class="lesson-desc">حاول توصل إلى 25 كلمة في الدقيقة بدقة 95%، وبعدها ارفع الهدف تدريجيًا.</p>
- <div style="background:#0d1528;padding:12px;border-radius:12px;color:var(--muted);font-size:13px;line-height:1.9">🏁 تذكّر: تدريب 10 دقائق يوميًا أفضل من التدريب مرة واحدة لمدة طويلة.</div>
-</aside>
-</div>
+ <nav class="nav" aria-label="التنقل الرئيسي">
+  <button class="active" data-page="training">⌨️ التدريب</button>
+  <button data-page="dashboard">📊 إحصائياتي</button>
+  <button data-page="coach">🎯 مدرب الأخطاء</button>
+  <button data-page="achievements">🏅 الإنجازات والشهادة</button>
+ </nav>
+
+ <section class="page active" id="page-training">
+  <div class="stats">
+   <div class="stat"><span>السرعة الحالية</span><strong id="wpm">0</strong><small>كلمة / دقيقة</small></div>
+   <div class="stat"><span>الدقة</span><strong id="accuracy">100%</strong><small>نسبة الأحرف الصحيحة</small></div>
+   <div class="stat"><span>الأخطاء</span><strong id="errors">0</strong><small>أحرف غير مطابقة</small></div>
+   <div class="stat"><span>الوقت</span><strong id="time">0:00</strong><small id="timerLabel">ابدأ عندما تكون جاهزًا</small></div>
+  </div>
+  <div class="layout">
+   <section class="panel">
+    <div class="section-head"><div><h2>منطقة التدريب</h2><p class="muted" style="font-size:12px;margin:4px 0 0">اكتب النص الظاهر أمامك، وستظهر نتيجتك تلقائيًا.</p></div><span class="tag" id="modeTag">تدريب حر</span></div>
+    <div class="daily-box">
+     <div class="section-head" style="margin:0"><strong>🌟 تحدي اليوم</strong><span class="tag" id="dailyStatus">لم تبدأ بعد</span></div>
+     <p>اختبار يومي يتغير كل يوم. أكمله لتحفظ نتيجتك وتبني سلسلة أيام متتالية.</p>
+     <div class="form-row"><button class="primary" id="dailyBtn">ابدأ تحدي اليوم</button><span class="muted" id="dailyBest" style="font-size:12px">أفضل نتيجة اليوم: —</span></div>
+    </div>
+    <div class="toolbar">
+     <select id="language" aria-label="لغة التدريب"><option value="ar">العربية</option><option value="en">English</option></select>
+     <select id="level" aria-label="مستوى الصعوبة"><option value="1">مبتدئ</option><option value="2">متوسط</option><option value="3">متقدم</option><option value="4">خبير</option></select>
+     <select id="duration" aria-label="مدة الاختبار"><option value="30">30 ثانية</option><option value="60" selected>دقيقة واحدة</option><option value="120">دقيقتان</option><option value="180">3 دقائق</option></select>
+     <button id="newText">نص جديد ↻</button>
+    </div>
+    <div class="progress"><div id="bar"></div></div>
+    <div class="sample" id="sample" aria-label="النص المطلوب كتابته"></div>
+    <textarea id="typing" placeholder="اضغط هنا وابدأ الكتابة..." spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+    <div class="actions">
+     <button class="primary" id="start">ابدأ / استمر</button>
+     <button id="restart">إعادة المحاولة</button>
+     <button id="showKeyboard">إظهار لوحة المفاتيح</button>
+    </div>
+    <div class="keyboard" id="keyboard" hidden></div>
+    <div class="result" id="result"></div>
+    <p class="hint">نصيحة: حافظ على دقتك أولًا، ولا تنظر إلى لوحة المفاتيح قدر الإمكان. يمكنك التدريب بالعربية أو الإنجليزية.</p>
+   </section>
+   <aside class="panel side">
+    <h3>مراحل التعلم</h3>
+    <p class="side-note">اختار المرحلة المناسبة لك. المراحل الأعلى تحتاج تركيزًا أكبر ونصوصًا أطول.</p>
+    <button class="lesson active" data-lesson="1">١. الأساسيات — مبتدئ</button>
+    <button class="lesson" data-lesson="2">٢. بناء الإيقاع — متوسط</button>
+    <button class="lesson" data-lesson="3">٣. السرعة والدقة — متقدم</button>
+    <button class="lesson" data-lesson="4">٤. تحدي المحترفين — خبير</button>
+    <hr class="side-sep">
+    <h3>تقدمك</h3>
+    <div class="side-note">أفضل سرعة مسجلة</div><div class="big-number" id="sideBest">0</div>
+    <div class="side-note" style="margin-top:12px">سلسلة التحدي اليومي</div><div class="big-number" id="sideStreak">0 يوم</div>
+    <hr class="side-sep">
+    <p class="side-note">التدريب القصير المنتظم يساعدك على بناء سرعة وثبات أفضل.</p>
+   </aside>
+  </div>
+ </section>
+
+ <section class="page" id="page-dashboard">
+  <div class="section-head"><div><h2>لوحة إحصائياتك</h2><p>كل نتائج الاختبارات تُحفظ على هذا الجهاز تلقائيًا.</p></div><button id="exportData">تنزيل نسخة من نتائجي</button></div>
+  <div class="grid-three" style="margin-bottom:14px">
+   <div class="mini-card"><span>أفضل سرعة</span><strong id="dashBest">0 كلمة/د</strong></div>
+   <div class="mini-card"><span>متوسط السرعة</span><strong id="dashAverage">0 كلمة/د</strong></div>
+   <div class="mini-card"><span>عدد الاختبارات</span><strong id="dashTests">0</strong></div>
+   <div class="mini-card"><span>متوسط الدقة</span><strong id="dashAccuracy">—</strong></div>
+   <div class="mini-card"><span>إجمالي وقت التدريب</span><strong id="dashTime">0 دقيقة</strong></div>
+   <div class="mini-card"><span>أيام التحدي المكتملة</span><strong id="dashDays">0</strong></div>
+  </div>
+  <div class="panel" style="box-shadow:none;margin-bottom:14px">
+   <div class="section-head"><div><h3>تطور سرعتك في آخر الاختبارات</h3><p>كل عمود يمثل اختبارًا محفوظًا.</p></div><span class="tag">كلمة / دقيقة</span></div>
+   <div id="historyChart" class="chart"></div>
+  </div>
+  <div class="panel" style="box-shadow:none">
+   <h3>آخر النتائج</h3>
+   <div id="recentResults" class="coach-list"></div>
+  </div>
+ </section>
+
+ <section class="page" id="page-coach">
+  <div class="section-head"><div><h2>🎯 مدرب الأخطاء الذكي</h2><p>يحلل أخطاءك المسجلة ويقترح تدريبًا على الحروف التي تحتاج مراجعة.</p></div><span class="tag">تحليل محلي على جهازك</span></div>
+  <div class="grid-two">
+   <div class="panel">
+    <h3>أكثر الحروف التي تخطئ فيها</h3>
+    <div id="weakKeys" class="coach-list"></div>
+   </div>
+   <div class="panel">
+    <h3>تدريب مخصص لك</h3>
+    <p class="muted" id="coachAdvice" style="font-size:13px;line-height:1.9">أكمل اختبارًا واحدًا على الأقل حتى يتمكن المدرب من تحليل أخطائك.</p>
+    <button class="primary" id="weakDrill" disabled>ابدأ تدريب الحروف الصعبة</button>
+   </div>
+  </div>
+  <div class="panel" style="margin-top:14px">
+   <h3>نصائح لتحسين الدقة</h3>
+   <div class="grid-three">
+    <div class="mini-card"><strong>١. خفّف السرعة</strong><span>اكتب بإيقاع ثابت، ولا تحاول الضغط على كل المفاتيح بسرعة كبيرة.</span></div>
+    <div class="mini-card"><strong>٢. راجع أخطاءك</strong><span>كرر الحروف التي يظهرها المدرب في تدريب قصير.</span></div>
+    <div class="mini-card"><strong>٣. استخدم أصابعك كلها</strong><span>وزّع الكتابة على الأصابع ولا تعتمد على إصبع واحد.</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="page" id="page-achievements">
+  <div class="section-head"><div><h2>🏅 الإنجازات والشهادات</h2><p>افتح شارات جديدة كلما تطور أداؤك.</p></div><span class="tag" id="achievementCount">0 من 9 إنجازات</span></div>
+  <div class="badge-grid" id="achievementGrid"></div>
+  <div class="panel" style="margin-top:16px">
+   <h3>إنشاء شهادة إنجاز</h3>
+   <p class="muted" style="font-size:13px;line-height:1.8">اكتب الاسم الذي تريد ظهوره على الشهادة. يمكنك طباعة الشهادة أو حفظها بصيغة PDF من نافذة الطباعة.</p>
+   <div class="form-row"><input id="certificateName" maxlength="45" placeholder="اكتب اسمك هنا (اختياري)"><button class="primary" id="makeCertificate">إنشاء الشهادة</button></div>
+   <p class="muted" style="font-size:11px;margin-bottom:0">الشهادة توثّق أفضل نتيجة مسجلة في هذا المتصفح، وليست اعتمادًا رسميًا.</p>
+  </div>
+ </section>
 </main>
-<footer>Typing Pro — تدريب مجاني على الكتابة باللمس</footer>
+<footer>Typing Pro — كل نتائجك محفوظة محليًا على جهازك. لا نحتاج إلى إنشاء حساب.</footer>
+
 <script>
+const STORE_KEY="typingProDataV3";
+const $=id=>document.getElementById(id);
 const texts={
  en:{
-  1:["asdf jkl; asdf jkl; sad lad fall ask","aaa sss ddd fff jjj kkk lll ;;;","dad asks; a lad falls; a flask"],
-  2:["the quick brown fox jumps over the lazy dog","practice makes progress when you stay calm and focused","keep your fingers on the home row and type with care"],
-  3:["I am learning to type faster without looking at the keyboard.","Small steps every day can make a big difference.","Accuracy comes first. Speed will improve with practice."],
-  4:["A professional typist combines rhythm, accuracy, and steady focus.","The best way to improve is to practice consistently and review your results.","Technology helps us learn, create, communicate, and solve problems."]
+  1:["the cat sat on the mat and the sun was warm","good typing starts with calm hands and careful fingers","small steps help you learn a new skill every day"],
+  2:["practice makes progress when you stay calm and focused","keep your fingers near the home row and type with care","a steady rhythm is more useful than rushing through every word"],
+  3:["I am learning to type faster without looking at the keyboard.","Accuracy comes first. Speed will improve with regular practice.","A clear plan and a little patience can make a big difference."],
+  4:["Professional typing combines rhythm, accuracy, and steady focus. Review your mistakes and practice the difficult letters.","Technology helps people learn, create, communicate, and solve problems in new ways.","Build a consistent routine, measure your progress, and improve one small skill at a time."]
  },
  ar:{
-  1:["سسس ااا للل ييي سسس ااا للل ييي","ب ب ب ت ت ت ن ن ن م م م","باب ماما بابا نام"],
-  2:["تدرب بهدوء وضع أصابعك على صف الارتكاز","حافظ على وضع مريح لليدين ولا تضغط بقوة على الأزرار","السرعة تأتي مع التدريب المنتظم والدقة"],
+  1:["أنا أتعلم الكتابة بهدوء كل يوم","بابا يقرأ كتابا جميلا في البيت","تساعدني الممارسة على تحسين مهارتي"],
+  2:["تدرب بهدوء وضع أصابعك على صف الارتكاز","حافظ على وضع مريح لليدين واكتب بإيقاع ثابت","تأتي السرعة مع التدريب المنتظم والمحافظة على الدقة"],
   3:["أنا أتعلم الكتابة بسرعة دون النظر إلى لوحة المفاتيح.","التدريب كل يوم يساعدني على تحقيق تقدم ملحوظ.","ابدأ ببطء ثم زد سرعتك عندما تتحسن دقتك."],
-  4:["الكتابة الاحترافية تحتاج إلى الدقة والتركيز والإيقاع المنتظم.","خصص وقتا قصيرا كل يوم للتدريب وراقب تطور مستواك.","استخدم جميع أصابعك وحاول ألا تنظر إلى لوحة المفاتيح أثناء الكتابة."]
- }};
-const $=id=>document.getElementById(id);
-let lesson=1,target="",started=false,startAt=0,timer=null,elapsed=0,limit=60,finished=false;
-function pickText(){let lang=$("language").value,lev=+$("level").value;let pool=texts[lang][lesson]||texts[lang][lev];return pool[Math.floor(Math.random()*pool.length)]}
-function render(){let typed=$("typing").value,html="";for(let i=0;i<target.length;i++){let cls=i<typed.length?(typed[i]===target[i]?"correct":"wrong"):(i===typed.length?"current":"");html+=`<span class="${cls}">${escapeHtml(target[i])}</span>`}$("sample").innerHTML=html;$("bar").style.width=Math.min(100,typed.length/target.length*100)+"%"}
-function escapeHtml(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;")}
-function metrics(){let typed=$("typing").value,correct=0;for(let i=0;i<typed.length;i++)if(typed[i]===target[i])correct++;let errors=typed.length-correct,mins=Math.max(elapsed,1)/60,wpm=Math.round((correct/5)/mins);$("wpm").textContent=elapsed? wpm:0;$("accuracy").textContent=(typed.length?Math.round(correct/typed.length*100):100)+"%";$("errors").textContent=errors;$("time").textContent=Math.floor(elapsed/60)+":"+String(elapsed%60).padStart(2,"0")}
-function stop(){clearInterval(timer);timer=null;finished=true;let typed=$("typing").value,correct=0;for(let i=0;i<typed.length;i++)if(typed[i]===target[i])correct++;let acc=typed.length?Math.round(correct/typed.length*100):0;let wpm=Math.round((correct/5)/(Math.max(elapsed,1)/60));$("result").classList.add("show");$("result").innerHTML=`<strong>أحسنت! خلص التدريب.</strong><br>سرعتك: ${wpm} كلمة/دقيقة — الدقة: ${acc}% — الأخطاء: ${typed.length-correct}`;$("typing").disabled=true}
-function tick(){elapsed=Math.floor((Date.now()-startAt)/1000);if(elapsed>=limit){elapsed=limit;metrics();stop();return}metrics()}
-function begin(){if(finished)return;if(!started){started=true;startAt=Date.now()-elapsed*1000;timer=setInterval(tick,250)}$("typing").focus()}
-function reset(){clearInterval(timer);timer=null;started=false;finished=false;elapsed=0;target=pickText();$("typing").value="";$("typing").disabled=false;$("result").classList.remove("show");$("result").innerHTML="";metrics();render()}
-$("typing").addEventListener("input",()=>{if(!started)begin();render();metrics();if($("typing").value.length>=target.length)stop()});
-$("start").onclick=begin;$("restart").onclick=reset;$("newText").onclick=reset;$("resetAll").onclick=()=>{lesson=1;document.querySelectorAll("[data-lesson]").forEach(b=>b.classList.toggle("active",b.dataset.lesson==="1"));reset()};
-$("language").onchange=reset;$("level").onchange=reset;$("duration").onchange=()=>{limit=+$("duration").value;reset()};
-document.querySelectorAll("[data-lesson]").forEach(b=>b.onclick=()=>{lesson=+b.dataset.lesson;document.querySelectorAll("[data-lesson]").forEach(x=>x.classList.toggle("active",x===b));$("level").value=String(Math.min(3,lesson));reset()});
-const keys="qwertyuiopasdfghjkl;zxcvbnm,.".split("");$("keyboard").innerHTML=keys.map(k=>`<div class="key" data-key="${k}">${k}</div>`).join("");
-$("showKeyboard").onclick=()=>{$("keyboard").hidden=!$("keyboard").hidden;$("showKeyboard").textContent=$("keyboard").hidden?"إظهار لوحة المفاتيح":"إخفاء لوحة المفاتيح"};
-document.addEventListener("keydown",e=>{let k=e.key.toLowerCase();document.querySelectorAll(".key").forEach(el=>el.classList.toggle("hit",el.dataset.key===k));setTimeout(()=>document.querySelectorAll(".key").forEach(el=>el.classList.remove("hit")),180)});
-limit=+$("duration").value;reset();
+  4:["الكتابة الاحترافية تحتاج إلى الدقة والتركيز والإيقاع المنتظم. خصص وقتا قصيرا كل يوم للتدريب.","استخدم جميع أصابعك وحاول ألا تنظر إلى لوحة المفاتيح أثناء الكتابة. راجع أخطاءك وتعلم منها.","يساعدنا الحاسوب على التعلم والتواصل وإنجاز الأعمال. ومع الممارسة المستمرة تصبح الكتابة أسهل وأسرع."]
+ }
+};
+const dailyTexts={
+ ar:["ابدأ يومك بهدف صغير، واكتب بهدوء وتركيز. لا تجعل السرعة أهم من الدقة، فكل محاولة تمنحك فرصة جديدة للتحسن.","النجاح في تعلم مهارة جديدة يحتاج إلى صبر وممارسة منتظمة. تدرب قليلًا كل يوم، وراقب تقدمك، واحتفل بكل خطوة تحققها.","استخدم لوحة المفاتيح بثقة، وحاول توزيع العمل على أصابعك. عندما تخطئ، توقف لحظة وصحح الخطأ ثم تابع بإيقاع هادئ."],
+ en:["A good day to learn begins with a clear goal. Type with care, keep a steady rhythm, and remember that accuracy is the foundation of speed.","Learning a new skill takes patience and regular practice. Spend a few minutes each day, review your progress, and celebrate every improvement.","Use the keyboard with confidence. Share the work between your fingers, correct mistakes calmly, and keep a steady typing rhythm."]
+};
+const achievements=[
+ {id:"first",icon:"🚀",name:"أول خطوة",desc:"أكمل أول اختبار كتابة.",test:d=>d.history.length>=1},
+ {id:"perfect",icon:"💎",name:"دقة مثالية",desc:"احصل على دقة 100% في اختبار.",test:d=>d.history.some(x=>x.accuracy===100)},
+ {id:"speed20",icon:"⚡",name:"سرعة 20",desc:"سجّل سرعة 20 كلمة في الدقيقة.",test:d=>bestWpm(d)>=20},
+ {id:"speed30",icon:"🔥",name:"سرعة 30",desc:"سجّل سرعة 30 كلمة في الدقيقة.",test:d=>bestWpm(d)>=30},
+ {id:"speed40",icon:"🏎️",name:"سرعة 40",desc:"سجّل سرعة 40 كلمة في الدقيقة.",test:d=>bestWpm(d)>=40},
+ {id:"speed50",icon:"👑",name:"سرعة 50",desc:"سجّل سرعة 50 كلمة في الدقيقة.",test:d=>bestWpm(d)>=50},
+ {id:"ten",icon:"📚",name:"مثابر",desc:"أكمل 10 اختبارات.",test:d=>d.history.length>=10},
+ {id:"daily3",icon:"📅",name:"ثلاثة أيام",desc:"أكمل تحديات 3 أيام متتالية.",test:d=>streak(d)>=3},
+ {id:"daily7",icon:"🌟",name:"أسبوع متواصل",desc:"أكمل تحديات 7 أيام متتالية.",test:d=>streak(d)>=7}
+];
+let data=loadData();
+let lesson=1,target="",started=false,startAt=0,timer=null,elapsed=0,limit=60,finished=false,dailyMode=false,coachDrill=false,lastKey="";
+function loadData(){try{const x=JSON.parse(localStorage.getItem(STORE_KEY)||"{}");return {history:Array.isArray(x.history)?x.history:[],daily:x.daily&&typeof x.daily==="object"?x.daily:{},profile:x.profile&&typeof x.profile==="object"?x.profile:{name:""},theme:x.theme==="light"?"light":"dark"};}catch(e){return {history:[],daily:{},profile:{name:""},theme:"dark"};}}
+function saveData(){try{localStorage.setItem(STORE_KEY,JSON.stringify(data));}catch(e){console.warn("تعذر حفظ النتائج",e);}}
+function dayKey(date){const d=date||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function bestWpm(d){return d.history.reduce((m,x)=>Math.max(m,Number(x.wpm)||0),0);}
+function streak(d){let n=0;const date=new Date();if(!d.daily[dayKey(date)])date.setDate(date.getDate()-1);while(d.daily[dayKey(date)]){n++;date.setDate(date.getDate()-1);}return n;}
+function escapeHtml(s){return String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");}
+function pickText(){const lang=$("language").value;if(dailyMode){const pool=dailyTexts[lang];return pool[hash(dayKey()+"-"+lang)%pool.length];}const pool=texts[lang][lesson]||texts[lang][1];return pool[Math.floor(Math.random()*pool.length)];}
+function typedArray(){return Array.from($("typing").value);}
+function targetArray(){return Array.from(target);}
+function getCounts(){const typed=typedArray(),chars=targetArray();let correct=0,errors=0;const errorMap={};for(let i=0;i<typed.length;i++){if(i<chars.length&&typed[i]===chars[i])correct++;else{errors++;if(i<chars.length){const key=chars[i];errorMap[key]=(errorMap[key]||0)+1;}else{errorMap["زيادة"]=(errorMap["زيادة"]||0)+1;}}}return {typed,chars,correct,errors,errorMap};}
+function currentWpm(correct){return Math.round((correct/5)/(Math.max(elapsed,1)/60));}
+function metrics(){const c=getCounts();const w=elapsed?currentWpm(c.correct):0;const acc=c.typed.length?Math.round(c.correct/c.typed.length*100):100;$("wpm").textContent=w;$("accuracy").textContent=acc+"%";$("errors").textContent=c.errors;$("time").textContent=Math.floor(elapsed/60)+":"+String(elapsed%60).padStart(2,"0");$("timerLabel").textContent=started?"الاختبار جارٍ":"ابدأ عندما تكون جاهزًا";return {...c,wpm:w,accuracy:acc};}
+function render(){const typed=typedArray(),chars=targetArray();let html="";for(let i=0;i<chars.length;i++){let cls=i<typed.length?(typed[i]===chars[i]?"correct":"wrong"):(i===typed.length?"current":"");html+='<span class="'+cls+'">'+escapeHtml(chars[i])+'</span>';}if(typed.length>chars.length)html+='<span class="wrong">'+escapeHtml(typed.slice(chars.length).join(""))+'</span>';$("sample").innerHTML=html;$("bar").style.width=Math.min(100,typed.length/Math.max(chars.length,1)*100)+"%";}
+function begin(){if(finished)return;if(!started){started=true;startAt=Date.now()-elapsed*1000;timer=setInterval(tick,250);} $("typing").focus();}
+function tick(){elapsed=Math.floor((Date.now()-startAt)/1000);if(elapsed>=limit){elapsed=limit;metrics();stopTest("time");return;}metrics();}
+function reset(){clearInterval(timer);timer=null;started=false;finished=false;elapsed=0;target=pickText();$("typing").value="";$("typing").disabled=false;$("result").classList.remove("show");$("result").innerHTML="";$("modeTag").textContent=dailyMode?"تحدي اليوم":"تدريب حر";$("typing").placeholder=$("language").value==="ar"?"اضغط هنا وابدأ الكتابة بالعربية...":"Click here and start typing...";metrics();render();renderDailyStatus();renderKeyboard();}
+function startDaily(){dailyMode=true;coachDrill=false;reset();$("dailyBtn").textContent="أنت في تحدي اليوم";$("dailyBtn").classList.add("active");$("typing").focus();}
+function setPractice(){dailyMode=false;$("dailyBtn").textContent="ابدأ تحدي اليوم";$("dailyBtn").classList.remove("active");reset();}
+function stopTest(reason){if(finished)return;clearInterval(timer);timer=null;finished=true;const m=metrics();const chars=targetArray();const test={date:new Date().toISOString(),day:dayKey(),language:$("language").value,level:lesson,duration:elapsed,wpm:m.wpm,accuracy:m.accuracy,errors:m.errors,correct:m.correct,mode:dailyMode?"daily":"practice",errorMap:m.errorMap};data.history.push(test);data.history=data.history.slice(-100);if(dailyMode){const old=data.daily[dayKey()]||{};data.daily[dayKey()]={best:Math.max(old.best||0,test.wpm),accuracy:Math.max(old.accuracy||0,test.accuracy),completed:true};}saveData();$("typing").disabled=true;const msg=reason==="time"?"انتهى الوقت!":"أكملت النص!";$("result").classList.add("show");$("result").innerHTML="<strong>"+msg+"</strong><br>سرعتك: <strong>"+m.wpm+" كلمة/دقيقة</strong> — الدقة: <strong>"+m.accuracy+"%</strong> — الأخطاء: <strong>"+m.errors+"</strong><br><span class='muted'>تم حفظ نتيجتك على هذا الجهاز.</span>";renderAll();if(dailyMode){$("dailyBtn").textContent="إعادة تحدي اليوم";} }
+$("typing").addEventListener("input",()=>{if(finished)return;if(!started)begin();render();metrics();if(typedArray().length>=targetArray().length)stopTest("complete");});
+$("typing").addEventListener("keydown",e=>{if(e.key.length===1){lastKey=e.key;document.querySelectorAll(".key").forEach(el=>el.classList.toggle("hit",el.dataset.key===lastKey));setTimeout(()=>document.querySelectorAll(".key").forEach(el=>el.classList.remove("hit")),180);}});
+$("start").onclick=begin;$("restart").onclick=()=>{if(coachDrill){coachDrill=false;setPractice();}else reset();};$("newText").onclick=()=>{coachDrill=false;setPractice();};
+$("dailyBtn").onclick=startDaily;
+$("language").onchange=()=>{coachDrill=false;setPractice();};$("level").onchange=()=>{lesson=+$("level").value;coachDrill=false;setPractice();};$("duration").onchange=()=>{limit=+$("duration").value;coachDrill=false;setPractice();};
+document.querySelectorAll("[data-lesson]").forEach(b=>b.onclick=()=>{lesson=+b.dataset.lesson;$("level").value=String(lesson);document.querySelectorAll("[data-lesson]").forEach(x=>x.classList.toggle("active",x===b));coachDrill=false;setPractice();});
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-page]").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-"+b.dataset.page));if(b.dataset.page==="dashboard")renderDashboard();if(b.dataset.page==="coach")renderCoach();if(b.dataset.page==="achievements")renderAchievements();});
+$("showKeyboard").onclick=()=>{$("keyboard").hidden=!$("keyboard").hidden;$("showKeyboard").textContent=$("keyboard").hidden?"إظهار لوحة المفاتيح":"إخفاء لوحة المفاتيح";};
+function renderKeyboard(){const ar=Array.from("ضصثقفغعهخحجدشسيبلاتنمكطئءؤرلاىةوزظ");const en=Array.from("qwertyuiopasdfghjklzxcvbnm");const keys=$("language").value==="ar"?ar:en;$("keyboard").innerHTML=keys.map(k=>'<div class="key" data-key="'+escapeHtml(k)+'">'+escapeHtml(k)+'</div>').join("");}
+function renderDailyStatus(){const record=data.daily[dayKey()];$("dailyStatus").textContent=record?"مكتمل اليوم ✅":"لم تبدأ بعد";$("dailyBest").textContent="أفضل نتيجة اليوم: "+(record?record.best+" كلمة/د":"—");$("sideStreak").textContent=streak(data)+" يوم";}
+function renderAll(){renderDailyStatus();$("sideBest").textContent=bestWpm(data);renderDashboard();renderCoach();renderAchievements();}
+function renderDashboard(){const h=data.history;const best=bestWpm(data);const avg=h.length?Math.round(h.reduce((a,x)=>a+x.wpm,0)/h.length):0;const accuracy=h.length?Math.round(h.reduce((a,x)=>a+x.accuracy,0)/h.length)+"%":"—";const totalSec=h.reduce((a,x)=>a+(x.duration||0),0);$("dashBest").textContent=best+" كلمة/د";$("dashAverage").textContent=avg+" كلمة/د";$("dashTests").textContent=h.length;$("dashAccuracy").textContent=accuracy;$("dashTime").textContent=Math.round(totalSec/60)+" دقيقة";$("dashDays").textContent=Object.keys(data.daily).length;$("sideBest").textContent=best;const recent=h.slice(-7);const max=Math.max(10,...recent.map(x=>x.wpm));$("historyChart").innerHTML=recent.length?recent.map((x,i)=>'<div class="bar-col"><div class="bar" title="'+x.wpm+' كلمة/د" style="height:'+Math.max(4,x.wpm/max*145)+'px"></div><small>'+(i+1)+'</small></div>').join(""):'<div class="empty" style="width:100%">لا توجد اختبارات محفوظة بعد. ابدأ أول تدريبك لتظهر هنا.</div>';$("recentResults").innerHTML=h.length?h.slice(-5).reverse().map(x=>'<div class="coach-row"><div><strong>'+x.wpm+' كلمة/د</strong><div class="muted" style="font-size:11px">'+(x.language==="ar"?"العربية":"English")+" — "+(x.mode==="daily"?"تحدي يومي":"تدريب حر")+'</div></div><div class="tag">'+x.accuracy+"% دقة</div></div>").join(""):'<div class="empty">لم تحفظ أي نتيجة حتى الآن.</div>';}
+function aggregateErrors(){const lang=$("language").value;const map={};data.history.filter(x=>x.language===lang).forEach(t=>Object.keys(t.errorMap||{}).forEach(k=>{if(k!=="زيادة")map[k]=(map[k]||0)+t.errorMap[k];}));return Object.entries(map).sort((a,b)=>b[1]-a[1]).slice(0,8);}
+function renderCoach(){const weak=aggregateErrors();$("weakKeys").innerHTML=weak.length?weak.map(([k,n])=>'<div class="coach-row"><div class="coach-char">'+escapeHtml(k)+'</div><div style="flex:1"><strong>الحرف '+escapeHtml(k)+'</strong><div class="muted" style="font-size:11px">تكرر الخطأ '+n+' مرة</div></div><span class="tag">'+n+' أخطاء</span></div>').join(""):'<div class="empty">لا توجد أخطاء مسجلة لهذه اللغة بعد. أكمل اختبارًا ثم ارجع للتحليل.</div>';$("weakDrill").disabled=!weak.length;$("coachAdvice").textContent=weak.length?"الحروف الأكثر ظهورًا في أخطائك هي: "+weak.slice(0,3).map(x=>x[0]).join("، ")+". اضغط على زر التدريب لإنشاء تمرين قصير عليها.":"أكمل اختبارًا واحدًا على الأقل حتى يتمكن المدرب من تحليل أخطائك.";}
+$("weakDrill").onclick=()=>{const weak=aggregateErrors();if(!weak.length)return;const chars=weak.slice(0,5).map(x=>x[0]);const parts=[];chars.forEach(ch=>{for(let i=0;i<7;i++)parts.push(ch);});target=parts.join(" ");coachDrill=true;dailyMode=false;clearInterval(timer);timer=null;started=false;finished=false;elapsed=0;$("modeTag").textContent="تدريب الحروف الصعبة";$("typing").value="";$("typing").disabled=false;$("result").classList.remove("show");$("result").innerHTML="";metrics();render();document.querySelectorAll("[data-page]").forEach(x=>x.classList.toggle("active",x.dataset.page==="training"));document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-training"));$("typing").focus();};
+function renderAchievements(){let unlocked=0;$("achievementGrid").innerHTML=achievements.map(a=>{const yes=a.test(data);if(yes)unlocked++;return '<div class="achievement '+(yes?"unlocked":"")+'"><div class="medal">'+a.icon+'</div><strong>'+a.name+(yes?" ✓":"")+'</strong><small>'+a.desc+'</small><div style="margin-top:9px"><span class="tag">'+(yes?"تم الفتح":"مقفلة")+'</span></div></div>';}).join("");$("achievementCount").textContent=unlocked+" من "+achievements.length+" إنجازات";}
+$("certificateName").value=data.profile.name||"";$("certificateName").addEventListener("input",()=>{data.profile.name=$("certificateName").value.slice(0,45);saveData();});
+$("makeCertificate").onclick=()=>{if(!data.history.length){alert("أكمل اختبارًا واحدًا على الأقل قبل إنشاء الشهادة.");return;}const name=($("certificateName").value||"متدرب Typing Pro").trim();const best=bestWpm(data);const tests=data.history.length;const avg=Math.round(data.history.reduce((a,x)=>a+x.wpm,0)/tests);const date=new Date().toLocaleDateString("ar-EG",{year:"numeric",month:"long",day:"numeric"});const win=window.open("","_blank");if(!win){alert("اسمح بفتح النافذة المنبثقة لإنشاء الشهادة.");return;}win.document.write('<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>شهادة Typing Pro</title><style>body{font-family:Tahoma,Arial;background:#eef2f7;padding:25px;color:#15243b}.cert{max-width:900px;margin:20px auto;background:white;border:12px double #3d8d79;padding:55px 35px;text-align:center;min-height:570px;display:flex;flex-direction:column;justify-content:center}.logo{font-size:18px;color:#3d8d79;letter-spacing:3px}.title{font-size:42px;margin:18px 0;color:#183a54}.name{font-size:34px;color:#277b67;border-bottom:1px solid #a9c9c1;display:inline-block;padding:15px 35px;margin:20px auto}.stats{font-size:20px;line-height:2;margin:18px}.date{margin-top:35px;color:#59677b}@media print{body{background:white;padding:0}.cert{margin:0;max-width:none;height:96vh;break-inside:avoid}}</style><div class="cert"><div class="logo">⌨ TYPING PRO</div><h1 class="title">شهادة إنجاز</h1><p>تُمنح هذه الشهادة إلى</p><div class="name">'+escapeHtml(name)+'</div><p>لإكمال تدريبات الكتابة وتطوير مهارات الطباعة.</p><div class="stats">أفضل سرعة: <b>'+best+' كلمة في الدقيقة</b><br>متوسط السرعة: <b>'+avg+' كلمة في الدقيقة</b><br>الاختبارات المكتملة: <b>'+tests+'</b></div><div class="date">'+date+'<br>Typing Pro — شهادة إنجاز شخصية غير رسمية</div></div><script>window.onload=()=>setTimeout(()=>window.print(),350)<\/script></html>');win.document.close();};
+$("exportData").onclick=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="typing-pro-results.json";a.click();URL.revokeObjectURL(url);};
+$("resetAll").onclick=()=>{if(!confirm("هل تريد حذف كل النتائج والإنجازات المحفوظة على هذا الجهاز؟"))return;localStorage.removeItem(STORE_KEY);data={history:[],daily:{},profile:{name:""},theme:data.theme};$("certificateName").value="";dailyMode=false;lesson=1;$("language").value="ar";$("level").value="1";$("duration").value="60";limit=60;document.querySelectorAll("[data-lesson]").forEach(b=>b.classList.toggle("active",b.dataset.lesson==="1"));setPractice();renderAll();};
+$("themeBtn").onclick=()=>{data.theme=data.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=data.theme;saveData();$("themeBtn").textContent=data.theme==="dark"?"☀️ المظهر":"🌙 المظهر";};
+document.documentElement.dataset.theme=data.theme;$("themeBtn").textContent=data.theme==="dark"?"☀️ المظهر":"🌙 المظهر";
+limit=+$("duration").value;lesson=+$("level").value;reset();renderAll();
+let installPrompt;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;$("installApp").style.display="inline-block";});$("installApp").onclick=async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installApp").style.display="none";};
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(err=>console.warn("Service Worker:",err)));}
 </script>
-  
-
-
-<script>
-let installPrompt;
-
-window.addEventListener('beforeinstallprompt', (e) => {
-  e.preventDefault();
-  installPrompt = e;
-  document.getElementById('installApp').style.display = 'block';
-});
-
-document.getElementById('installApp').addEventListener('click', async () => {
-  if (!installPrompt) return;
-  installPrompt.prompt();
-  await installPrompt.userChoice;
-  installPrompt = null;
-});
-</script>
-  <script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./service-worker.js');
-  });
-}
-</script>
-
-</body></html>
-
+</body>
+</html>
